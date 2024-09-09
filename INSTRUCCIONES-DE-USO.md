@@ -1,0 +1,32 @@
+### Como trabajar con este repositorio
+
+Para comenzar debe clonar el repositorio.
+
+1. En GitHub.com, se debe navegar a la página principal del repositorio.
+
+2. Encima de la lista de archivos, hacer clic en el botón de color verde "Código".
+
+3. Copia la dirección URL del repositorio.
+
+   * Para clonar el repositorio con HTTPS, en "HTTPS", hacer clic en los cuadrados superpuestos o simplemente copiar la URL con el Ratón.
+
+4. Abrir Git Bash o utilizar la consola Bash en su IDE de preferencia.
+
+5. Cambiar el directorio de trabajo actual a la ubicación en donde quieres clonar el directorio.
+
+6. Escriba git clone en la consola Bash y pegue la dirección URL que ha copiado antes.
+
+git clone https://github.com/SU-NOMBRE/NOMBRE-REPOSITORIO
+
+Y listo, ya debería de tener el repositorio clonado.
+
+### Como ejecutar el código
+
+Para comenzar con la ejecución del código, primero se deben modificar algunas variables acerca de nuestra información relacionada a la base de datos PostgreSQL. El archivo se encuentra en la siguiente ruta:
+
+![image](https://github.com/user-attachments/assets/8bb75d5f-80c8-4342-b3da-315de58b8620)
+
+Dentro del mismo se debe configurar el usuario y contraseña correspondiente a la base de datos de la persona que este utilizando el programa. Concretamente se debe modificar spring.datasource.username (hace referencia al usuario) y spring.datasource.password (hace referencia a la contraseña)
+
+Modificadas las líneas, para ejecutar el código se debe dirigir a la carpeta pa, y luego al archivo PaAplication.java. Correrlo.
+
