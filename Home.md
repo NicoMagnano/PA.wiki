@@ -5,13 +5,7 @@ comercio electrónico. La empresa busca implementar un sistema de gestión integ
 su nueva plataforma de eCommerce que le permita mejorar la eficiencia de sus
 operaciones en la web y ofrecer una excelente experiencia de compra a sus clientes.
 
-Catedra: Programacion Avanzada
 
-Integrantes:
-Araujo Bautista	               
-Magnano Nicolas Mauricio	
-Piermarini Matias Ezequiel
-Monti Fernando	
 
 
 
