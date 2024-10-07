@@ -1,4 +1,4 @@
-### Presentación del dominio
+# Presentación del dominio
 
 La tienda Geraldine, ubicada en Hernando, Córdoba, se dedica a la comercialización de ropa y accesorios. La tienda maneja tanto productos de moda femenina, incluyendo una variedad de talles y estilos, con el objetivo de cubrir todas las temporadas y tendencias.
 Antes de agregar un nuevo producto a su catálogo, Geraldine revisa que los artículos cumplan con los estándares de calidad establecidos. Además, cada producto debe contar con la información necesaria como el nombre, descripción, talla, color, precio, cantidad en stock y categoría.
