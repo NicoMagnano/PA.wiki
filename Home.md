@@ -7,6 +7,12 @@ operaciones en la web y ofrecer una excelente experiencia de compra a sus client
 
 Catedra: Programacion Avanzada
 
+Integrantes:
+Araujo Bautista	                13418		[Bautistaaraujo7@gmail.com](mailto:Bautistaaraujo7@gmail.com) 
+Magnano Nicolas Mauricio	14654		[nicomagnano12@gmail.com](mailto:nicomagnano12@gmail.com)
+Piermarini Matias Ezequiel	14242		[Matiaspiermarini45@gmail.com](mailto:Matiaspiermarini45@gmail.com) 
+Monti Fernando			10289		[fermonti93@gmail.com](mailto:fermonti93@gmail.com)
+
 
 
 
